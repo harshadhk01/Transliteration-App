@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- PERMISSIONS - What the app needs to access -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Camera hardware requirement (set to false to allow installing on devices without a camera) -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application
+        android:label="@string/app_name"
+        android:theme="@style/Theme.MargSetu"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="34"
+        tools:replace="android:usesCleartextTraffic">
+        <!--
+             Removed attributes like android:icon, android:allowBackup, android:roundIcon,
+             and android:supportsRtl. These are now being provided by your build.gradle's
+             default configuration to eliminate linter conflicts and "not allowed here" errors.
+
+             tools:targetApi is set to 34 to match your build.gradle's targetSdk.
+             tools:replace is used to force the cleartext traffic setting during manifest merging.
+        -->
+
+        <!-- Main screen (first screen user sees) -->
+        <activity
+            android:name="activities.MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Test screen (for debugging only) -->
+        <activity
+            android:name="activities.TestActivity"
+            android:exported="false"
+            android:screenOrientation="portrait">
+        </activity>
+
+        <!-- Camera screen -->
+        <activity
+            android:name="activities.CameraActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Result screen (shows transliteration) -->
+        <activity
+            android:name="activities.ResultActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Manual text input screen -->
+        <activity
+            android:name="activities.ManualInputActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- AR view screen -->
+        <activity
+            android:name="activities.ARActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

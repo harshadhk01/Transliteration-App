@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- App theme colors (Saffron/Green from Indian flag) -->
+    <color name="primary">#FF9933</color>
+    <color name="primary_dark">#E68A2E</color>
+    <color name="primary_light">#FFAD5C</color>
+
+    <color name="accent">#138808</color>
+    <color name="accent_light">#2FA72A</color>
+
+    <!-- Background colors -->
+    <color name="background">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <!-- Overlay colors (semi-transparent) -->
+    <color name="overlay_dark">#80000000</color>
+    <color name="overlay_light">#40FFFFFF</color>
+</resources>

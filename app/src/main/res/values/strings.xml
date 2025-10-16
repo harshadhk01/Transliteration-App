@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Marg Setu</string>
+    <string name="app_tagline">Bridge the Scripts</string>
+
+    <!-- Home Screen -->
+    <string name="scan_sign">Scan Street Sign</string>
+    <string name="upload_image">Upload Image</string>
+    <string name="manual_input">Manual Input</string>
+
+    <!-- Camera Screen -->
+    <string name="capture">Capture</string>
+    <string name="flash">Flash</string>
+    <string name="gallery">Gallery</string>
+
+    <!-- Result Screen -->
+    <string name="detected_text">Detected Text</string>
+    <string name="transliterated_text">Transliterated Text</string>
+    <string name="select_target_script">Select Target Script</string>
+    <string name="copy_text">Copy Text</string>
+    <string name="speak">Speak</string>
+    <string name="view_ar">View in AR</string>
+    <string name="try_again">Try Again</string>
+
+    <!-- Scripts -->
+    <string name="devanagari">Devanagari (हिंदी)</string>
+    <string name="gurmukhi">Gurmukhi (ਪੰਜਾਬੀ)</string>
+    <string name="telugu">Telugu (తెలుగు)</string>
+    <string name="roman">Roman (English)</string>
+
+    <!-- Permissions -->
+    <string name="camera_permission_required">Camera permission is required</string>
+    <string name="storage_permission_required">Storage permission is required</string>
+    <string name="permission_denied">Permission denied</string>
+
+    <!-- Errors -->
+    <string name="no_text_detected">No text detected. Please try again.</string>
+    <string name="error_processing">Error processing image</string>
+    <string name="camera_error">Camera initialization failed</string>
+
+    <!-- AR Screen (THIS WAS MISSING!) -->
+    <string name="ar_not_supported">AR is not supported on this device</string>
+    <string name="point_camera_at_sign">Point camera at the sign</string>
+</resources>
